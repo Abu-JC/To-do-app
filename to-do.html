@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="to-do.css">
+    <script src="to-do.js"></script>
+    <title>To-do app</title>
+</head>
+<body>
+    <div id="note-book">
+        <header id="head">
+            <h1>TO-DO APP</h1>
+            <p class="header-text">My Activities</p>
+            <form action="submit">
+                <input placeholder="Search for activity..." type="search">
+                <button class="search-button">Search</button>
+            </form>
+        </header>
+        <section id="Activities">
+            <h2>Today's Activities</h2>
+            <ul id="to-do">
+                <li>
+                    <span class="action">Going to do Shopping</span>
+                    <span class="delete">Delete</span>
+                </li>
+                <li>
+                    <span class="action">Going to church</span>
+                    <span class="delete">Delete</span>
+                </li>
+                <li>
+                    <span class="action">Bying the book "Atomic habits"</span>
+                    <span class="delete">Delete</span>
+                </li>
+                <li>
+                    <span class="action">Visiting home</span>
+                    <span class="delete">Delete</span>
+                </li>
+                <li>
+                    <span class="action"> Studing for the CAT</span>
+                    <span class="delete">Delete</span>
+                </li>
+                <li>
+                    <span class="action">Playing e-football</span>
+                    <span class="delete">Delete</span>
+                </li>
+            </ul>
+        </section>
+        <section id="functions">
+            <form id="function">
+                <input id="check" type="checkbox">
+                <label for="check">Hide all activities</label><br>
+                <input id="Add-activity" placeholder="Add an activity" type="text">
+                <button class="add">Add activity</button>
+            </form>
+        </section>
+    </div>
+    
+</body>
+</html>

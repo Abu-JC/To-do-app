@@ -1,0 +1,117 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Helvetica, sans-serif;
+    font-weight: lighter;
+    background:radial-gradient(circle closest-side at center,rgb(39, 173, 197),rgb(143, 190, 232));
+}
+#note-book{
+    width: 800px;
+    height: 1000px;
+    margin: 70px 0 0 0;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+#head{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.17);
+
+}
+#head h1{
+    margin-bottom: 5px;
+
+}
+#head p{
+    font-size: 25px;
+}
+#head input{
+    width: 300px;
+    height: 40px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+#head input::placeholder{
+    font-size: 15px;
+
+}
+#head button{
+    color:white;
+    background-color: rgb(11, 129, 129);
+    border-radius: 6px;
+    width: 75px;
+    height: 40px;
+    font-size: 19px;
+    margin: 0 0 0 15px;
+}
+#head button:hover{
+    cursor: pointer;
+
+}
+
+#Activities{
+    display: flex;
+    flex-direction: column;
+    margin:5px 0 15px 10px;
+    width: 100%;
+    height: auto;
+    
+}
+ul{list-style: none;
+display: flex;
+flex-direction: column;
+}
+ul li{
+    font-size: 20px;
+    margin: 21px 0 21px 0; 
+}
+ul li .action{
+    float:left;
+    width: 40%;
+    margin: 5px 0 5px 0 ; 
+
+}
+ul li .delete{
+    float:right;
+    width: 10%;
+    color:white;
+    cursor:pointer;
+    background-color: rgb(11, 129, 129);
+    border-radius: 6px;
+    font-size: 19px;
+    text-align: center;
+    margin: 0 30px 0 0;
+    height: 40px;}
+
+#functions{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    
+}
+#Add-activity{
+    font-size: 17px;
+    width: 300px;
+    height: 40px;
+}
+#Add-activity::placeholder{
+    font-size: 17px;
+}
+
+.add{
+    width: 90px;
+    height:60px;
+    color:white;
+    cursor:pointer;
+    background-color: rgb(11, 129, 129);
+    border-radius: 6px;
+    font-size: 19px;
+    text-align: center;
+}
+.hidden{
+    display:none;
+    transition:0.5s ease;
+}
